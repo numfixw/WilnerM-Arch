@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wilner Mera portfolio</title>
+<meta name="claude:search" content="Architecture student portfolio website. Visitors browse studio projects, building analysis, a short film and digital design work, open each project and enlarge its drawings and renders. White pages with wide bold titles and one strong colour per project.">
+<meta name="description" content="Architecture portfolio of Wilner Mera, fourth-year B.Arch student.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="name" href="#home">Wilner Mera</a>
+  <nav><a href="#about">About</a><a href="#contents">Contents</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="home-view">
+  <section class="intro">
+    <h1>Wilner Mera</h1>
+    <p>I am a fourth-year B.Arch student. I design public buildings and test how light, heat and people move through them.</p>
+  </section>
+  <a class="hero" href="#balance">
+    <img src="img/balance-stair.webp" srcset="img/balance-stair-s.webp 1000w, img/balance-stair.webp 2400w" sizes="100vw" width="2400" height="988" alt="Orange spiral stair in Balance Pool Center, looking past it into the pool hall">
+    <span>Balance, Pool Center</span>
+  </a>
+  <section id="about" class="about">
+    <h2>About</h2>
+    <div>
+      <p>I am in my fourth year of a Bachelor of Architecture at New York Institute of Technology.</p>
+      <p>My studio work runs from a bathhouse and a house for an artist to a gallery in Central Park, apartments, a theater and a pool center in the Bronx. Alongside studio I study building performance, film and graphic design.</p>
+    </div>
+    <dl>
+      <dt>Phone</dt><dd><a href="tel:+19177539061">(917) 753-9061</a></dd>
+      <dt>Email</dt><dd><a href="mailto:wmera@nyit.edu">wmera@nyit.edu</a></dd>
+      <dt>Modeling</dt><dd>Rhino, Grasshopper, Revit</dd>
+      <dt>Performance</dt><dd>ClimateStudio</dd>
+      <dt>Graphics</dt><dd>Illustrator, Photoshop, InDesign, Affinity, Figma</dd>
+    </dl>
+    <div class="resume"><h3>Résumé</h3><a class="resume-sheet" href="resume.pdf" target="_blank" rel="noopener"><img src="img/resume.webp" width="1700" height="2200" alt="Résumé of Wilner Mera"></a>
+      <p><a href="resume.pdf" download="Wilner-Mera-Resume.pdf">Download résumé (PDF)</a></p></div>
+  </section>
+  <section id="contents" class="contents"><h2>Contents</h2><div id="toc"></div></section>
+  <section id="work" class="work"><h2>Work</h2><div id="grid"></div></section>
+</main>
+
+<main id="project-view" hidden></main>
+
+<footer id="contact">
+  <h2>Contact</h2>
+  <a href="mailto:wmera@nyit.edu">wmera@nyit.edu</a>
+  <p><a href="tel:+19177539061">(917) 753-9061</a></p>
+  <p>All work by Wilner Mera unless credited otherwise.</p>
+</footer>
+
+<dialog id="viewer" aria-label="Enlarged image">
+  <img id="v-img" alt="">
+  <p id="v-cap"></p>
+  <button id="v-prev" aria-label="Previous image">Previous</button>
+  <button id="v-next" aria-label="Next image">Next</button>
+  <button id="v-close" aria-label="Close">Close</button>
+</dialog>
+
+<script src="projects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
