@@ -1,0 +1,3 @@
+.bit-content { display: contents; }
+/* BlurText draws a <p>. Make it look like the tag it replaces, not like the site's paragraphs. */
+[data-bit][data-bit="BlurText"] > p { margin: 0; max-width: none; font: inherit; color: inherit; }

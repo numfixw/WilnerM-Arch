@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>React Bits bridge demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  .demo{padding:clamp(32px,5vw,72px) var(--gut) 0}
+  .demo h2{font-size:clamp(24px,2.8vw,38px);margin-bottom:8px}
+  .demo code{font-size:15px;overflow-wrap:anywhere}
+  .demo>:last-child{margin-top:24px}
+  .demo .chroma-title,.demo .chroma-subtitle{white-space:normal}
+</style>
+</head>
+<body>
+<!-- Project links go to index.html, because the project pages live there. -->
+<script>addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();location.href="index.html"+a.getAttribute("href")}})</script>
+<main>
+  <section class="intro">
+    <h1 data-bit="BlurText" data-bit-delay="120">Wilner Mera</h1>
+    <p>Each block below is plain HTML with a data-bit attribute. The bridge turns it into a React Bits component.</p>
+  </section>
+  <section class="demo"><h2>ChromaGrid</h2><code>data-bit="ChromaGrid" data-bit-year="4"</code>
+    <div data-bit="ChromaGrid" data-bit-year="4" data-bit-columns="4" data-bit-card-radius="0"><a href="#work">See all work</a></div></section>
+  <section class="demo"><h2>FlowingMenu</h2><code>data-bit="FlowingMenu" data-bit-ids="paper-falling,cascading-house,park-gallery,sunken-vessels"</code>
+    <div data-bit="FlowingMenu" data-bit-ids="paper-falling,cascading-house,park-gallery,sunken-vessels"><a href="#work">See all work</a></div></section>
+  <section class="demo"><h2>SpotlightCard</h2><code>data-bit="SpotlightCard" data-bit-spotlight-color="#e4570b"</code>
+    <div data-bit="SpotlightCard" data-bit-spotlight-color="#e4570b" data-bit-intensity="0.6"><h3>Balance, Pool Center</h3><p>Public pool in Soundview, Bronx. Move the pointer over this card.</p><a href="#balance">Open the project</a></div></section>
+  <section class="demo" style="padding-bottom:72px"><h2>FadeContent</h2><code>data-bit="FadeContent" data-bit-duration="1.2"</code>
+    <div data-bit="FadeContent" data-bit-duration="1.2"><img src="img/balance-pool-s.webp" alt="The pool hall in Balance Pool Center, under exposed roof trusses"></div></section>
+</main>
+<script src="projects.js"></script>
+<script type="module" src="bits/dist/bridge.js"></script>
+</body>
+</html>
