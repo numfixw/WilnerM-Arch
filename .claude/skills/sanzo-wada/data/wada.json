@@ -1,0 +1,1321 @@
+{
+ "about": "Sanzo Wada, A Dictionary of Color Combinations. See references/sources.md.",
+ "colors": {
+  "Hermosa Pink": {
+   "hex": "#F9C1CE",
+   "cmyk": [0, 30, 6, 0]
+  },
+  "Corinthian Pink": {
+   "hex": "#F8B6BA",
+   "cmyk": [0, 35, 15, 0]
+  },
+  "Cameo Pink": {
+   "hex": "#E0B3B6",
+   "cmyk": [10, 32, 19, 0]
+  },
+  "Fawn": {
+   "hex": "#D1B0A7",
+   "cmyk": [18, 31, 30, 0]
+  },
+  "Light Brown Drab": {
+   "hex": "#B59392",
+   "cmyk": [8, 30, 20, 25]
+  },
+  "Coral Red": {
+   "hex": "#F58E84",
+   "cmyk": [0, 55, 40, 0]
+  },
+  "Fresh Color": {
+   "hex": "#F6917E",
+   "cmyk": [0, 53, 45, 0]
+  },
+  "Grenadine Pink": {
+   "hex": "#F48067",
+   "cmyk": [0, 62, 58, 0]
+  },
+  "Eosine Pink": {
+   "hex": "#F37F94",
+   "cmyk": [0, 63, 23, 0]
+  },
+  "Spinel Red": {
+   "hex": "#F27291",
+   "cmyk": [0, 70, 21, 0]
+  },
+  "Old Rose": {
+   "hex": "#D46D7A",
+   "cmyk": [15, 70, 40, 0]
+  },
+  "Eugenia Red A": {
+   "hex": "#E2625E",
+   "cmyk": [7, 76, 60, 0]
+  },
+  "Eugenia Red B": {
+   "hex": "#DA525D",
+   "cmyk": [0, 80, 50, 10]
+  },
+  "Raw Sienna": {
+   "hex": "#BB7125",
+   "cmyk": [18, 58, 100, 12]
+  },
+  "Vinaceous Tawny": {
+   "hex": "#C56127",
+   "cmyk": [17, 72, 100, 6]
+  },
+  "Jasper Red": {
+   "hex": "#EB5324",
+   "cmyk": [2, 83, 100, 0]
+  },
+  "Spectrum Red": {
+   "hex": "#E31F26",
+   "cmyk": [5, 100, 100, 0]
+  },
+  "Red Orange": {
+   "hex": "#DD4027",
+   "cmyk": [9, 90, 100, 0]
+  },
+  "Etruscan Red": {
+   "hex": "#C55347",
+   "cmyk": [16, 80, 74, 6]
+  },
+  "Burnt Sienna": {
+   "hex": "#AE5224",
+   "cmyk": [22, 76, 100, 15]
+  },
+  "Ochre Red": {
+   "hex": "#AB544D",
+   "cmyk": [18, 73, 63, 20]
+  },
+  "Scarlet": {
+   "hex": "#CB2F43",
+   "cmyk": [10, 95, 72, 7]
+  },
+  "Carmine": {
+   "hex": "#CC1236",
+   "cmyk": [0, 100, 75, 16]
+  },
+  "Indian Lake": {
+   "hex": "#C53C69",
+   "cmyk": [12, 89, 35, 9]
+  },
+  "Rosolanc Purple": {
+   "hex": "#B73F74",
+   "cmyk": [30, 90, 33, 0]
+  },
+  "Pomegranite Purple": {
+   "hex": "#B71F57",
+   "cmyk": [23, 100, 50, 6]
+  },
+  "Hydrangea Red": {
+   "hex": "#A94151",
+   "cmyk": [38, 90, 70, 0]
+  },
+  "Brick Red": {
+   "hex": "#A84222",
+   "cmyk": [22, 84, 100, 18]
+  },
+  "Carmine Red": {
+   "hex": "#A62C37",
+   "cmyk": [25, 95, 80, 16]
+  },
+  "Pompeian Red": {
+   "hex": "#AB2439",
+   "cmyk": [18, 97, 74, 19]
+  },
+  "Red": {
+   "hex": "#A72144",
+   "cmyk": [30, 100, 70, 10]
+  },
+  "Brown": {
+   "hex": "#7C4226",
+   "cmyk": [35, 74, 90, 35]
+  },
+  "Hay's Russet": {
+   "hex": "#793327",
+   "cmyk": [37, 85, 87, 35]
+  },
+  "Vandyke Red": {
+   "hex": "#82241F",
+   "cmyk": [32, 95, 95, 33]
+  },
+  "Pansy Purple": {
+   "hex": "#7D133A",
+   "cmyk": [34, 100, 60, 34]
+  },
+  "Pale Burnt Lake": {
+   "hex": "#802626",
+   "cmyk": [25, 90, 80, 40]
+  },
+  "Violet Red": {
+   "hex": "#642D5E",
+   "cmyk": [75, 100, 50, 5]
+  },
+  "Vistoris Lake": {
+   "hex": "#6D4145",
+   "cmyk": [40, 71, 55, 40]
+  },
+  "Sulpher Yellow": {
+   "hex": "#F5ECC2",
+   "cmyk": [4, 4, 28, 0]
+  },
+  "Pale Lemon Yellow": {
+   "hex": "#FFEFAE",
+   "cmyk": [0, 4, 38, 0]
+  },
+  "Naples Yellow": {
+   "hex": "#FBE6A0",
+   "cmyk": [2, 7, 44, 0]
+  },
+  "Ivory Buff": {
+   "hex": "#EBD3A2",
+   "cmyk": [8, 15, 40, 0]
+  },
+  "Seashell Pink": {
+   "hex": "#FDD4BD",
+   "cmyk": [0, 19, 23, 0]
+  },
+  "Light Pinkish Cinnamon": {
+   "hex": "#FCC79B",
+   "cmyk": [0, 25, 40, 0]
+  },
+  "Pinkish Cinnamon": {
+   "hex": "#EEB480",
+   "cmyk": [5, 32, 53, 0]
+  },
+  "Cinnamon Buff": {
+   "hex": "#FDC57E",
+   "cmyk": [0, 25, 57, 0]
+  },
+  "Cream Yellow": {
+   "hex": "#FDBF68",
+   "cmyk": [0, 28, 68, 0]
+  },
+  "Golden Yellow": {
+   "hex": "#F3A257",
+   "cmyk": [2, 42, 74, 0]
+  },
+  "Vinaceous Cinnamon": {
+   "hex": "#EEA78C",
+   "cmyk": [4, 40, 42, 0]
+  },
+  "Ochraceous Salmon": {
+   "hex": "#D8A37B",
+   "cmyk": [15, 38, 55, 0]
+  },
+  "Isabella Color": {
+   "hex": "#C5A56E",
+   "cmyk": [15, 28, 60, 10]
+  },
+  "Maple": {
+   "hex": "#C59F6B",
+   "cmyk": [5, 26, 56, 20]
+  },
+  "Olive Buff": {
+   "hex": "#C1C494",
+   "cmyk": [16, 6, 42, 12]
+  },
+  "Ecru": {
+   "hex": "#C2AE93",
+   "cmyk": [20, 25, 40, 6]
+  },
+  "Yellow": {
+   "hex": "#FFF200",
+   "cmyk": [0, 0, 100, 0]
+  },
+  "Lemon Yellow": {
+   "hex": "#F8ED43",
+   "cmyk": [5, 0, 85, 0]
+  },
+  "Apricot Yellow": {
+   "hex": "#FFDD00",
+   "cmyk": [0, 10, 100, 0]
+  },
+  "Pyrite Yellow": {
+   "hex": "#CAB356",
+   "cmyk": [23, 25, 80, 0]
+  },
+  "Olive Ocher": {
+   "hex": "#D6B43E",
+   "cmyk": [18, 26, 90, 0]
+  },
+  "Yellow Ocher": {
+   "hex": "#E2B540",
+   "cmyk": [12, 28, 88, 0]
+  },
+  "Orange Yellow": {
+   "hex": "#FCB315",
+   "cmyk": [0, 33, 100, 0]
+  },
+  "Yellow Orange": {
+   "hex": "#F99D1B",
+   "cmyk": [0, 45, 100, 0]
+  },
+  "Apricot Orange": {
+   "hex": "#F68C50",
+   "cmyk": [0, 55, 75, 0]
+  },
+  "Orange": {
+   "hex": "#F37420",
+   "cmyk": [0, 68, 100, 0]
+  },
+  "Peach Red": {
+   "hex": "#F15A30",
+   "cmyk": [0, 80, 90, 0]
+  },
+  "English Red": {
+   "hex": "#D96629",
+   "cmyk": [13, 73, 100, 0]
+  },
+  "Cinnamon Rufous": {
+   "hex": "#C27544",
+   "cmyk": [20, 60, 82, 5]
+  },
+  "Orange Rufous": {
+   "hex": "#C16B27",
+   "cmyk": [18, 65, 100, 8]
+  },
+  "Sulphine Yellow": {
+   "hex": "#C19F2C",
+   "cmyk": [24, 32, 100, 4]
+  },
+  "Khaki": {
+   "hex": "#BC892B",
+   "cmyk": [24, 45, 100, 6]
+  },
+  "Citron Yellow": {
+   "hex": "#B2B73E",
+   "cmyk": [35, 17, 95, 0]
+  },
+  "Citrine": {
+   "hex": "#B09F36",
+   "cmyk": [36, 32, 100, 0]
+  },
+  "Buffy Citrine": {
+   "hex": "#96874D",
+   "cmyk": [42, 40, 82, 8]
+  },
+  "Dark Citrine": {
+   "hex": "#8B835B",
+   "cmyk": [38, 34, 67, 20]
+  },
+  "Light Grayish Olive": {
+   "hex": "#848061",
+   "cmyk": [43, 36, 62, 19]
+  },
+  "Krongbergs Green": {
+   "hex": "#84875E",
+   "cmyk": [48, 35, 70, 12]
+  },
+  "Olive": {
+   "hex": "#837E31",
+   "cmyk": [48, 38, 100, 15]
+  },
+  "Orange Citrine": {
+   "hex": "#986F2D",
+   "cmyk": [28, 48, 92, 24]
+  },
+  "Sudan Brown": {
+   "hex": "#A36752",
+   "cmyk": [25, 60, 65, 19]
+  },
+  "Olive Green": {
+   "hex": "#6B7140",
+   "cmyk": [56, 40, 85, 22]
+  },
+  "Light Brownish Olive": {
+   "hex": "#806E4B",
+   "cmyk": [42, 46, 73, 24]
+  },
+  "Deep Grayish Olive": {
+   "hex": "#635A3A",
+   "cmyk": [50, 48, 78, 37]
+  },
+  "Pale Raw Umber": {
+   "hex": "#71502F",
+   "cmyk": [46, 63, 87, 32]
+  },
+  "Sepia": {
+   "hex": "#644B1E",
+   "cmyk": [48, 60, 100, 40]
+  },
+  "Madder Brown": {
+   "hex": "#762C19",
+   "cmyk": [36, 88, 100, 38]
+  },
+  "Mars Brown Tobacco": {
+   "hex": "#653514",
+   "cmyk": [39, 76, 100, 47]
+  },
+  "Vandyke Brown": {
+   "hex": "#4B3317",
+   "cmyk": [56, 71, 97, 52]
+  },
+  "Turquoise Green": {
+   "hex": "#B5DECC",
+   "cmyk": [29, 0, 24, 0]
+  },
+  "Glaucous Green": {
+   "hex": "#B4CDC2",
+   "cmyk": [30, 9, 24, 0]
+  },
+  "Dark Greenish Glaucous": {
+   "hex": "#B7C2A9",
+   "cmyk": [30, 15, 36, 0]
+  },
+  "Yellow Green": {
+   "hex": "#AFD472",
+   "cmyk": [35, 0, 72, 0]
+  },
+  "Light Green Yellow": {
+   "hex": "#C7D14F",
+   "cmyk": [26, 5, 85, 0]
+  },
+  "Night Green": {
+   "hex": "#87C540",
+   "cmyk": [52, 0, 100, 0]
+  },
+  "Olive Yellow": {
+   "hex": "#A6A159",
+   "cmyk": [40, 30, 80, 0]
+  },
+  "Artemesia Green": {
+   "hex": "#709390",
+   "cmyk": [57, 28, 39, 8]
+  },
+  "Andover Green": {
+   "hex": "#6D7E77",
+   "cmyk": [60, 40, 50, 10]
+  },
+  "Rainette Green": {
+   "hex": "#8FA071",
+   "cmyk": [42, 20, 62, 10]
+  },
+  "Chromium Green": {
+   "hex": "#719470",
+   "cmyk": [50, 16, 58, 20]
+  },
+  "Pistachio Green": {
+   "hex": "#648F7B",
+   "cmyk": [64, 29, 56, 6]
+  },
+  "Sea Green": {
+   "hex": "#00B49B",
+   "cmyk": [80, 0, 51, 0]
+  },
+  "Benzol Green": {
+   "hex": "#00978D",
+   "cmyk": [100, 15, 55, 0]
+  },
+  "Light Porcelain Green": {
+   "hex": "#00908A",
+   "cmyk": [86, 22, 50, 3]
+  },
+  "Green": {
+   "hex": "#489B6E",
+   "cmyk": [75, 21, 73, 0]
+  },
+  "Dull Viridian Green": {
+   "hex": "#009465",
+   "cmyk": [90, 20, 80, 0]
+  },
+  "Oil Green": {
+   "hex": "#819238",
+   "cmyk": [53, 28, 100, 8]
+  },
+  "Diamine Green": {
+   "hex": "#1A7444",
+   "cmyk": [87, 32, 91, 18]
+  },
+  "Cossack Green": {
+   "hex": "#437742",
+   "cmyk": [76, 32, 91, 18]
+  },
+  "Lincoln Green": {
+   "hex": "#555832",
+   "cmyk": [60, 48, 86, 37]
+  },
+  "Blackish Olive": {
+   "hex": "#42533E",
+   "cmyk": [56, 32, 63, 55]
+  },
+  "Deep Slate Olive": {
+   "hex": "#253122",
+   "cmyk": [76, 60, 80, 62]
+  },
+  "Nile Blue": {
+   "hex": "#BCE4E5",
+   "cmyk": [25, 0, 10, 0]
+  },
+  "Pale King's Blue": {
+   "hex": "#A7D4E4",
+   "cmyk": [33, 4, 7, 0]
+  },
+  "Light Glaucous Blue": {
+   "hex": "#A5C8D1",
+   "cmyk": [35, 10, 14, 0]
+  },
+  "Salvia Blue": {
+   "hex": "#97ACC8",
+   "cmyk": [41, 25, 10, 0]
+  },
+  "Cobalt Green": {
+   "hex": "#96D1AA",
+   "cmyk": [42, 0, 42, 0]
+  },
+  "Calamine Blue": {
+   "hex": "#78CDD0",
+   "cmyk": [50, 0, 20, 0]
+  },
+  "Venice Green": {
+   "hex": "#62C6BF",
+   "cmyk": [58, 0, 30, 0]
+  },
+  "Cerulian Blue": {
+   "hex": "#0093A5",
+   "cmyk": [84, 26, 32, 0]
+  },
+  "Peacock Blue": {
+   "hex": "#00939B",
+   "cmyk": [100, 19, 43, 0]
+  },
+  "Green Blue": {
+   "hex": "#099197",
+   "cmyk": [82, 24, 40, 3]
+  },
+  "Olympic Blue": {
+   "hex": "#5A82B3",
+   "cmyk": [69, 44, 10, 0]
+  },
+  "Blue": {
+   "hex": "#006EB8",
+   "cmyk": [95, 54, 0, 0]
+  },
+  "Antwarp Blue": {
+   "hex": "#007190",
+   "cmyk": [100, 40, 30, 10]
+  },
+  "Helvetia Blue": {
+   "hex": "#005B8D",
+   "cmyk": [100, 62, 19, 10]
+  },
+  "Dark Medici Blue": {
+   "hex": "#547076",
+   "cmyk": [70, 45, 45, 15]
+  },
+  "Dusky Green": {
+   "hex": "#004F46",
+   "cmyk": [100, 30, 64, 50]
+  },
+  "Deep Lyons Blue": {
+   "hex": "#1C4286",
+   "cmyk": [100, 85, 15, 6]
+  },
+  "Violet Blue": {
+   "hex": "#40456A",
+   "cmyk": [85, 79, 38, 16]
+  },
+  "Vandar Poel's Blue": {
+   "hex": "#064F6E",
+   "cmyk": [100, 73, 43, 10]
+  },
+  "Dark Tyrian Blue": {
+   "hex": "#12354E",
+   "cmyk": [90, 66, 36, 50]
+  },
+  "Dull Violet Black": {
+   "hex": "#1E0E3F",
+   "cmyk": [95, 106, 38, 50]
+  },
+  "Deep Indigo": {
+   "hex": "#051230",
+   "cmyk": [100, 92, 52, 60]
+  },
+  "Deep Slate Green": {
+   "hex": "#112F2C",
+   "cmyk": [80, 50, 60, 70]
+  },
+  "Grayish Lavender A": {
+   "hex": "#B5B1D8",
+   "cmyk": [28, 28, 0, 0]
+  },
+  "Grayish Lavender B": {
+   "hex": "#C0A9B3",
+   "cmyk": [25, 33, 20, 0]
+  },
+  "Laelia Pink": {
+   "hex": "#CA92A8",
+   "cmyk": [20, 48, 18, 0]
+  },
+  "Lilac": {
+   "hex": "#B984AF",
+   "cmyk": [28, 54, 8, 0]
+  },
+  "Eupatorium Purple": {
+   "hex": "#BF5892",
+   "cmyk": [25, 79, 12, 0]
+  },
+  "Light Mauve": {
+   "hex": "#9A72AA",
+   "cmyk": [43, 62, 5, 0]
+  },
+  "Aconite Violet": {
+   "hex": "#A36AA5",
+   "cmyk": [39, 68, 5, 0]
+  },
+  "Dull Blue Violet": {
+   "hex": "#80719E",
+   "cmyk": [57, 60, 17, 0]
+  },
+  "Dark Soft Violet": {
+   "hex": "#66629C",
+   "cmyk": [70, 68, 13, 0]
+  },
+  "Blue Violet": {
+   "hex": "#6450A1",
+   "cmyk": [72, 80, 0, 0]
+  },
+  "Purple Drab": {
+   "hex": "#84565B",
+   "cmyk": [38, 65, 49, 26]
+  },
+  "Deep Violet / Plumbeous": {
+   "hex": "#70727C",
+   "cmyk": [61, 52, 43, 7]
+  },
+  "Veronia Purple": {
+   "hex": "#8C4C62",
+   "cmyk": [42, 78, 46, 15]
+  },
+  "Dark Slate Purple": {
+   "hex": "#704357",
+   "cmyk": [64, 85, 60, 10]
+  },
+  "Taupe Brown": {
+   "hex": "#7A4456",
+   "cmyk": [30, 70, 35, 40]
+  },
+  "Violet Carmine": {
+   "hex": "#713B4C",
+   "cmyk": [64, 90, 70, 10]
+  },
+  "Violet": {
+   "hex": "#4F4086",
+   "cmyk": [85, 90, 18, 0]
+  },
+  "Red Violet": {
+   "hex": "#59256A",
+   "cmyk": [76, 100, 25, 15]
+  },
+  "Cotinga Purple": {
+   "hex": "#501345",
+   "cmyk": [66, 100, 42, 40]
+  },
+  "Dusky Madder Violet": {
+   "hex": "#4E1D4C",
+   "cmyk": [75, 100, 46, 30]
+  },
+  "White": {
+   "hex": "#FFFFFF",
+   "cmyk": [0, 0, 0, 0]
+  },
+  "Neutral Gray": {
+   "hex": "#B6BFC1",
+   "cmyk": [29, 18, 20, 0]
+  },
+  "Mineral Gray": {
+   "hex": "#A2B0AD",
+   "cmyk": [33, 18, 25, 7]
+  },
+  "Warm Gray": {
+   "hex": "#A1A39A",
+   "cmyk": [37, 28, 36, 3]
+  },
+  "Slate Color": {
+   "hex": "#34454C",
+   "cmyk": [85, 70, 62, 30]
+  },
+  "Black": {
+   "hex": "#111314",
+   "cmyk": [20, 10, 15, 100]
+  },
+  "Pale Purplish Vinaceous": {
+   "hex": "#FCE2DF",
+   "cmyk": [0, 13, 8, 0],
+   "estimated": true
+  },
+  "Pale Cinnamon-Pink": {
+   "hex": "#F5DFCB",
+   "cmyk": [3, 12, 19, 0],
+   "estimated": true
+  },
+  "Pale Ecru-Drab": {
+   "hex": "#C5B7AF",
+   "cmyk": [23, 25, 27, 0],
+   "estimated": true
+  },
+  "Raw Sienna (Vol. 2)": {
+   "hex": "#C67727",
+   "cmyk": [18, 58, 100, 6],
+   "estimated": true
+  },
+  "Carmine Red (Vol. 2)": {
+   "hex": "#A9603E",
+   "cmyk": [25, 65, 80, 16],
+   "estimated": true
+  },
+  "Hays Russet (Vol. 2)": {
+   "hex": "#7C3220",
+   "cmyk": [37, 85, 95, 33],
+   "estimated": true
+  },
+  "Sea-foam Yellow": {
+   "hex": "#EFE6BD",
+   "cmyk": [6, 6, 29, 0],
+   "estimated": true
+  },
+  "Citrine (Vol. 2)": {
+   "hex": "#A59730",
+   "cmyk": [36, 32, 100, 7],
+   "estimated": true
+  },
+  "Dull Citrine": {
+   "hex": "#878456",
+   "cmyk": [52, 45, 78, 0],
+   "estimated": true
+  },
+  "Pale Turtle Green": {
+   "hex": "#C2CD9D",
+   "cmyk": [25, 10, 45, 0],
+   "estimated": true
+  },
+  "Rainette Green (Vol. 2)": {
+   "hex": "#7A8C61",
+   "cmyk": [42, 20, 62, 28],
+   "estimated": true
+  },
+  "Grape Green": {
+   "hex": "#A1A863",
+   "cmyk": [41, 25, 74, 0],
+   "estimated": true
+  },
+  "Diamine Green (Vol. 2)": {
+   "hex": "#1F8B40",
+   "cmyk": [87, 20, 100, 10],
+   "estimated": true
+  },
+  "Pale Kings Blue": {
+   "hex": "#F1F5E9",
+   "cmyk": [5, 1, 9, 0],
+   "estimated": true
+  },
+  "Pale Methy Blue": {
+   "hex": "#3FB0B4",
+   "cmyk": [68, 12, 30, 0],
+   "estimated": true
+  },
+  "Dull Violet Black (Vol. 2)": {
+   "hex": "#091A46",
+   "cmyk": [100, 90, 38, 50],
+   "estimated": true
+  },
+  "Violet Ultramarine": {
+   "hex": "#503394",
+   "cmyk": [85, 100, 0, 0],
+   "estimated": true
+  },
+  "Dark Perilla Purple": {
+   "hex": "#4E2A33",
+   "cmyk": [77, 95, 85, 20],
+   "estimated": true
+  },
+  "Dull Purplish Black": {
+   "hex": "#393531",
+   "cmyk": [85, 85, 90, 20],
+   "estimated": true
+  }
+ },
+ "vol1": {
+  "1": ["English Red", "Cerulian Blue"],
+  "2": ["Yellow Orange", "Dark Tyrian Blue"],
+  "3": ["Raw Sienna", "Pale Lemon Yellow"],
+  "4": ["Isabella Color", "Red Violet"],
+  "5": ["Cossack Green", "Vandar Poel's Blue"],
+  "6": ["Grenadine Pink", "Deep Indigo"],
+  "7": ["Orange", "Glaucous Green"],
+  "8": ["Cinnamon Rufous", "Grayish Lavender A"],
+  "9": ["Violet Red", "Dull Blue Violet"],
+  "10": ["Cinnamon Rufous", "Dark Citrine"],
+  "11": ["Ivory Buff", "Mineral Gray"],
+  "12": ["Isabella Color", "Green Blue"],
+  "13": ["Raw Sienna", "Veronia Purple"],
+  "14": ["Spinel Red", "Naples Yellow"],
+  "15": ["Benzol Green", "Grayish Lavender A"],
+  "16": ["Vandyke Red", "Pale King's Blue"],
+  "17": ["Eugenia Red B", "Sea Green"],
+  "18": ["Fawn", "Dusky Madder Violet"],
+  "19": ["Mars Brown Tobacco", "Night Green"],
+  "20": ["Calamine Blue", "Laelia Pink"],
+  "21": ["Grenadine Pink", "Sea Green"],
+  "22": ["Yellow", "Deep Lyons Blue"],
+  "23": ["Cinnamon Buff", "Light Mauve"],
+  "24": ["Sepia", "Veronia Purple"],
+  "25": ["Etruscan Red", "Nile Blue"],
+  "26": ["Golden Yellow", "Pale Raw Umber"],
+  "27": ["Corinthian Pink", "Slate Color"],
+  "28": ["Madder Brown", "Deep Indigo"],
+  "29": ["Krongbergs Green", "Salvia Blue"],
+  "30": ["Pompeian Red", "Mineral Gray"],
+  "31": ["Red Orange", "Pale Lemon Yellow"],
+  "32": ["Ochraceous Salmon", "Night Green"],
+  "33": ["Raw Sienna", "Slate Color"],
+  "34": ["Eosine Pink", "Neutral Gray"],
+  "35": ["Light Brown Drab", "Carmine Red"],
+  "36": ["Sulphine Yellow", "Turquoise Green"],
+  "37": ["Brick Red", "Red Violet"],
+  "38": ["Diamine Green", "Deep Lyons Blue"],
+  "39": ["Carmine", "Helvetia Blue"],
+  "40": ["Vinaceous Tawny", "Citron Yellow"],
+  "41": ["Dark Citrine", "Calamine Blue"],
+  "42": ["Yellow Ocher", "Violet"],
+  "43": ["Corinthian Pink", "Aconite Violet"],
+  "44": ["Light Porcelain Green", "Olympic Blue"],
+  "45": ["Seashell Pink", "Lemon Yellow"],
+  "46": ["Orange", "Black"],
+  "47": ["Etruscan Red", "Grayish Lavender B"],
+  "48": ["Rosolanc Purple", "Helvetia Blue"],
+  "49": ["Pale King's Blue", "Blue"],
+  "50": ["Ivory Buff", "Dusky Madder Violet"],
+  "51": ["Carmine Red", "Blue"],
+  "52": ["Sulpher Yellow", "Black"],
+  "53": ["Yellow Orange", "Dusky Madder Violet"],
+  "54": ["Benzol Green", "Light Glaucous Blue"],
+  "55": ["Old Rose", "White"],
+  "56": ["Grayish Lavender B", "Violet"],
+  "57": ["Taupe Brown", "Slate Color"],
+  "58": ["Hay's Russet", "Sea Green"],
+  "59": ["Eosine Pink", "Citrine"],
+  "60": ["Pale Lemon Yellow", "Dark Tyrian Blue"],
+  "61": ["Light Green Yellow", "Cotinga Purple"],
+  "62": ["Yellow", "Black"],
+  "63": ["Vistoris Lake", "Cerulian Blue"],
+  "64": ["Aconite Violet", "Dark Soft Violet"],
+  "65": ["Sulphine Yellow", "Calamine Blue"],
+  "66": ["Olive Ocher", "Olive Green"],
+  "67": ["Olympic Blue", "Dark Tyrian Blue"],
+  "68": ["Light Brown Drab", "Yellow"],
+  "69": ["Warm Gray", "Black"],
+  "70": ["Raw Sienna", "Lincoln Green"],
+  "71": ["Pompeian Red", "Ochraceous Salmon"],
+  "72": ["Sulpher Yellow", "Pale King's Blue"],
+  "73": ["Pale Raw Umber", "Rainette Green"],
+  "74": ["Turquoise Green", "Green Blue"],
+  "75": ["Pale King's Blue", "Violet Blue"],
+  "76": ["Pale Lemon Yellow", "Warm Gray"],
+  "77": ["Eugenia Red B", "Vandar Poel's Blue"],
+  "78": ["Pinkish Cinnamon", "Venice Green"],
+  "79": ["Madder Brown", "Green Blue"],
+  "80": ["Sulpher Yellow", "Light Mauve"],
+  "81": ["Golden Yellow", "Warm Gray"],
+  "82": ["Hay's Russet", "Dusky Madder Violet"],
+  "83": ["Olive Buff", "Violet Blue"],
+  "84": ["Seashell Pink", "Deep Slate Green"],
+  "85": ["Vinaceous Tawny", "Antwarp Blue"],
+  "86": ["Raw Sienna", "Sea Green"],
+  "87": ["Corinthian Pink", "Citron Yellow"],
+  "88": ["Seashell Pink", "Blue"],
+  "89": ["Yellow Orange", "Violet Blue"],
+  "90": ["Eosine Pink", "Aconite Violet"],
+  "91": ["Vistoris Lake", "Orange Rufous"],
+  "92": ["Coral Red", "Benzol Green"],
+  "93": ["Citrine", "Light Glaucous Blue"],
+  "94": ["Ivory Buff", "Dusky Green"],
+  "95": ["Hay's Russet", "Dull Violet Black"],
+  "96": ["Yellow Ocher", "Olive"],
+  "97": ["Corinthian Pink", "Etruscan Red"],
+  "98": ["Madder Brown", "Violet Blue"],
+  "99": ["Pale Lemon Yellow", "Cerulian Blue"],
+  "100": ["Buffy Citrine", "Dull Blue Violet"],
+  "101": ["Cameo Pink", "Deep Lyons Blue"],
+  "102": ["Ivory Buff", "Orange Rufous"],
+  "103": ["Cinnamon Rufous", "Dusky Madder Violet"],
+  "104": ["Carmine Red", "Sulpher Yellow"],
+  "105": ["Cameo Pink", "Chromium Green"],
+  "106": ["Antwarp Blue", "Dull Violet Black"],
+  "107": ["Apricot Yellow", "Light Grayish Olive"],
+  "108": ["Eosine Pink", "Brick Red"],
+  "109": ["Pale Lemon Yellow", "Blackish Olive"],
+  "110": ["Brown", "Vandyke Brown"],
+  "111": ["Pale Lemon Yellow", "Yellow Green"],
+  "112": ["Grenadine Pink", "Black"],
+  "113": ["Seashell Pink", "Vandyke Brown"],
+  "114": ["Orange Yellow", "Antwarp Blue"],
+  "115": ["Naples Yellow", "Peach Red"],
+  "116": ["Cameo Pink", "Blue Violet"],
+  "117": ["Carmine", "Black"],
+  "118": ["Yellow Ocher", "Vandyke Brown"],
+  "119": ["Light Glaucous Blue", "Dark Tyrian Blue"],
+  "120": ["Cameo Pink", "Pompeian Red"],
+  "121": ["Brown", "Ochraceous Salmon", "Lincoln Green"],
+  "122": ["Carmine", "Cream Yellow", "Benzol Green"],
+  "123": ["Coral Red", "Lemon Yellow", "Taupe Brown"],
+  "124": ["Pale Burnt Lake", "Yellow Ocher", "Olive Yellow"],
+  "125": ["Fawn", "Cerulian Blue", "Violet Blue"],
+  "126": ["Ivory Buff", "Yellow Ocher", "Deep Lyons Blue"],
+  "127": ["Cinnamon Buff", "Pistachio Green", "Dark Soft Violet"],
+  "128": ["Corinthian Pink", "Venice Green", "Light Mauve"],
+  "129": ["Apricot Yellow", "Khaki", "Salvia Blue"],
+  "130": ["Raw Sienna", "Carmine Red", "Violet"],
+  "131": ["Raw Sienna", "English Red", "Peacock Blue"],
+  "132": ["Sulpher Yellow", "Golden Yellow", "Citrine"],
+  "133": ["Vandyke Red", "Citrine", "Sea Green"],
+  "134": ["Eosine Pink", "Light Mauve", "Red Violet"],
+  "135": ["Sulpher Yellow", "Cossack Green", "Salvia Blue"],
+  "136": ["Scarlet", "Dull Viridian Green", "Red Violet"],
+  "137": ["Etruscan Red", "Cinnamon Buff", "Pistachio Green"],
+  "138": ["Golden Yellow", "Lemon Yellow", "Venice Green"],
+  "139": ["Salvia Blue", "Deep Indigo", "Neutral Gray"],
+  "140": ["Golden Yellow", "Antwarp Blue", "Slate Color"],
+  "141": ["Orange", "Yellow Green", "Dark Tyrian Blue"],
+  "142": ["Hydrangea Red", "Sulphine Yellow", "Salvia Blue"],
+  "143": ["Blue", "Lilac", "Warm Gray"],
+  "144": ["Rosolanc Purple", "Orange", "Black"],
+  "145": ["Brown", "Citron Yellow", "Dull Violet Black"],
+  "146": ["Khaki", "Deep Grayish Olive", "Diamine Green"],
+  "147": ["Spinel Red", "Vandyke Red", "Turquoise Green"],
+  "148": ["Olive Ocher", "Orange Yellow", "Cerulian Blue"],
+  "149": ["Olive Ocher", "Orange", "Deep Slate Green"],
+  "150": ["Seashell Pink", "Citron Yellow", "Glaucous Green"],
+  "151": ["Sulpher Yellow", "Yellow Orange", "Vandar Poel's Blue"],
+  "152": ["Etruscan Red", "Hay's Russet", "Light Glaucous Blue"],
+  "153": ["Eosine Pink", "Orange Yellow", "Citron Yellow"],
+  "154": ["Carmine", "Yellow", "Blue"],
+  "155": ["Jasper Red", "Benzol Green", "Deep Indigo"],
+  "156": ["Olive Ocher", "Cobalt Green", "Violet"],
+  "157": ["Pansy Purple", "Olive Ocher", "Olympic Blue"],
+  "158": ["Lemon Yellow", "Cinnamon Rufous", "Night Green"],
+  "159": ["Khaki", "Calamine Blue", "Grayish Lavender A"],
+  "160": ["Sulphine Yellow", "Pale Raw Umber", "Dark Medici Blue"],
+  "161": ["Brown", "Pinkish Cinnamon", "Helvetia Blue"],
+  "162": ["Old Rose", "Rainette Green", "Lilac"],
+  "163": ["Apricot Yellow", "Turquoise Green", "Antwarp Blue"],
+  "164": ["Red Orange", "Orange Yellow", "Violet"],
+  "165": ["Cameo Pink", "Spinel Red", "Vistoris Lake"],
+  "166": ["Grenadine Pink", "Naples Yellow", "Deep Slate Green"],
+  "167": ["Ecru", "Pale King's Blue", "Vandar Poel's Blue"],
+  "168": ["Lemon Yellow", "Vandar Poel's Blue", "Veronia Purple"],
+  "169": ["Corinthian Pink", "Pale Lemon Yellow", "Warm Gray"],
+  "170": ["Rosolanc Purple", "Orange Yellow", "Red Violet"],
+  "171": ["Pale Burnt Lake", "Yellow Orange", "Glaucous Green"],
+  "172": ["Cinnamon Rufous", "Antwarp Blue", "Red Violet"],
+  "173": ["Lemon Yellow", "Madder Brown", "Turquoise Green"],
+  "174": ["Corinthian Pink", "Grayish Lavender B", "Taupe Brown"],
+  "175": ["Pinkish Cinnamon", "Olive Buff", "Blue Violet"],
+  "176": ["Hermosa Pink", "Seashell Pink", "Calamine Blue"],
+  "177": ["Pale Burnt Lake", "Buffy Citrine", "Grayish Lavender A"],
+  "178": ["Ivory Buff", "Light Glaucous Blue", "Green Blue"],
+  "179": ["Red Orange", "Golden Yellow", "Deep Lyons Blue"],
+  "180": ["Cinnamon Buff", "Light Mauve", "Neutral Gray"],
+  "181": ["Carmine Red", "Violet", "Cotinga Purple"],
+  "182": ["Raw Sienna", "Vandyke Brown", "Deep Indigo"],
+  "183": ["Deep Violet / Plumbeous", "Veronia Purple", "Red Violet"],
+  "184": ["Spinel Red", "Ivory Buff", "Light Grayish Olive"],
+  "185": ["Light Brown Drab", "Etruscan Red", "Pale Lemon Yellow"],
+  "186": ["Hay's Russet", "Ochraceous Salmon", "Blue"],
+  "187": ["Helvetia Blue", "Grayish Lavender B", "Aconite Violet"],
+  "188": ["Rainette Green", "Salvia Blue", "Cobalt Green"],
+  "189": ["Lemon Yellow", "Deep Slate Olive", "Venice Green"],
+  "190": ["Ivory Buff", "English Red", "Black"],
+  "191": ["Light Brown Drab", "Yellow Ocher", "Blue"],
+  "192": ["Cream Yellow", "Vandyke Brown", "Deep Violet / Plumbeous"],
+  "193": ["Grenadine Pink", "Naples Yellow", "Light Porcelain Green"],
+  "194": ["Jasper Red", "Seashell Pink", "Olympic Blue"],
+  "195": ["Spinel Red", "Pale Lemon Yellow", "Neutral Gray"],
+  "196": ["Citron Yellow", "Pale King's Blue", "Blue Violet"],
+  "197": ["Eosine Pink", "Dark Soft Violet", "Neutral Gray"],
+  "198": ["Burnt Sienna", "Apricot Yellow", "Green"],
+  "199": ["Ochre Red", "Light Brownish Olive", "Deep Lyons Blue"],
+  "200": ["Carmine Red", "Olive Buff", "Chromium Green"],
+  "201": ["Grenadine Pink", "Olive", "Cobalt Green"],
+  "202": ["Turquoise Green", "Cobalt Green", "Slate Color"],
+  "203": ["Pale Lemon Yellow", "Vinaceous Cinnamon", "Lincoln Green"],
+  "204": ["Rosolanc Purple", "Cinnamon Rufous", "Light Glaucous Blue"],
+  "205": ["Pale Burnt Lake", "Vinaceous Cinnamon", "Violet"],
+  "206": ["Corinthian Pink", "Golden Yellow", "Cinnamon Rufous"],
+  "207": ["Sudan Brown", "Glaucous Green", "Black"],
+  "208": ["Sulpher Yellow", "Green Blue", "Antwarp Blue"],
+  "209": ["Ivory Buff", "Yellow Orange", "Salvia Blue"],
+  "210": ["Cinnamon Buff", "Lemon Yellow", "Lincoln Green"],
+  "211": ["Apricot Orange", "Olive Yellow", "Deep Indigo"],
+  "212": ["Pompeian Red", "Orange Citrine", "Salvia Blue"],
+  "213": ["Vinaceous Cinnamon", "Apricot Yellow", "Pale King's Blue"],
+  "214": ["Ivory Buff", "Sudan Brown", "Violet"],
+  "215": ["Cream Yellow", "Blue", "Eupatorium Purple"],
+  "216": ["Jasper Red", "Green", "Black"],
+  "217": ["Pale Burnt Lake", "Ochraceous Salmon", "Diamine Green"],
+  "218": ["Helvetia Blue", "Grayish Lavender A", "Deep Violet / Plumbeous"],
+  "219": ["Jasper Red", "Chromium Green", "Dusky Green"],
+  "220": ["Pomegranite Purple", "Ochraceous Salmon", "Aconite Violet"],
+  "221": ["Carmine Red", "Neutral Gray", "Black"],
+  "222": ["Yellow Ocher", "Yellow Orange", "Orange Rufous"],
+  "223": ["Light Brown Drab", "Ochraceous Salmon", "Turquoise Green"],
+  "224": ["Spinel Red", "Dark Medici Blue", "Taupe Brown"],
+  "225": ["Carmine", "Dusky Green", "Dark Slate Purple"],
+  "226": ["Vistoris Lake", "Cream Yellow", "Violet"],
+  "227": ["Hermosa Pink", "Light Glaucous Blue", "Cerulian Blue"],
+  "228": ["Carmine Red", "Pale Lemon Yellow", "Neutral Gray"],
+  "229": ["Golden Yellow", "Deep Slate Olive", "Neutral Gray"],
+  "230": ["Grenadine Pink", "Turquoise Green", "Cobalt Green"],
+  "231": ["Cameo Pink", "Hay's Russet", "Olympic Blue"],
+  "232": ["Carmine", "Pinkish Cinnamon", "Deep Indigo"],
+  "233": ["Carmine Red", "Buffy Citrine", "Violet Blue"],
+  "234": ["Cinnamon Buff", "Pale Raw Umber", "Pale King's Blue"],
+  "235": ["Ivory Buff", "Yellow Orange", "Grayish Lavender B"],
+  "236": ["Khaki", "Deep Lyons Blue", "Purple Drab"],
+  "237": ["Carmine Red", "Madder Brown", "Salvia Blue"],
+  "238": ["Ochraceous Salmon", "Cotinga Purple", "Warm Gray"],
+  "239": ["Light Brown Drab", "Pyrite Yellow", "Glaucous Green"],
+  "240": ["Fresh Color", "Yellow", "Cerulian Blue"],
+  "241": ["Red Orange", "Pale Lemon Yellow", "Isabella Color", "Dark Medici Blue"],
+  "242": ["Eosine Pink", "Burnt Sienna", "Diamine Green", "Black"],
+  "243": ["Raw Sienna", "Ivory Buff", "Olive Green", "Slate Color"],
+  "244": ["Light Brown Drab", "Vinaceous Tawny", "Andover Green", "Antwarp Blue"],
+  "245": ["Carmine Red", "Oil Green", "Dark Tyrian Blue", "Slate Color"],
+  "246": ["Corinthian Pink", "Brick Red", "Sulpher Yellow", "Cinnamon Buff"],
+  "247": ["Raw Sienna", "Apricot Yellow", "Benzol Green", "Deep Lyons Blue"],
+  "248": ["Eosine Pink", "Khaki", "Grayish Lavender A", "Dark Slate Purple"],
+  "249": ["Hay's Russet", "Ecru", "Olive Ocher", "Dark Medici Blue"],
+  "250": ["Pyrite Yellow", "Peach Red", "Sea Green", "Nile Blue"],
+  "251": ["Red", "Yellow", "Diamine Green", "Slate Color"],
+  "252": ["Eugenia Red B", "Raw Sienna", "Sulphine Yellow", "Green Blue"],
+  "253": ["Lemon Yellow", "Apricot Orange", "Cotinga Purple", "Slate Color"],
+  "254": ["Corinthian Pink", "Sulpher Yellow", "Olive", "Laelia Pink"],
+  "255": ["Raw Sienna", "Pyrite Yellow", "Calamine Blue", "Black"],
+  "256": ["Vinaceous Cinnamon", "Orange", "Dull Viridian Green", "Black"],
+  "257": ["Spectrum Red", "Orange Yellow", "Blue", "Aconite Violet"],
+  "258": ["Pale Burnt Lake", "Pinkish Cinnamon", "Olive", "Antwarp Blue"],
+  "259": ["Lemon Yellow", "Green Blue", "Helvetia Blue", "Warm Gray"],
+  "260": ["Old Rose", "Vinaceous Cinnamon", "Glaucous Green", "Sea Green"],
+  "261": ["Red", "Pale Lemon Yellow", "Calamine Blue", "Warm Gray"],
+  "262": ["Eugenia Red B", "Ivory Buff", "Citrine", "Cossack Green"],
+  "263": ["Burnt Sienna", "Pinkish Cinnamon", "Turquoise Green", "Slate Color"],
+  "264": ["Corinthian Pink", "Red Orange", "Dark Greenish Glaucous", "Cerulian Blue"],
+  "265": ["Old Rose", "Apricot Yellow", "Olive Yellow", "Dull Violet Black"],
+  "266": ["Spectrum Red", "Ivory Buff", "Rainette Green", "Benzol Green"],
+  "267": ["Cream Yellow", "Yellow Orange", "Benzol Green", "Blue"],
+  "268": ["Light Brown Drab", "Raw Sienna", "Deep Slate Olive", "Nile Blue"],
+  "269": ["Raw Sienna", "Pale Burnt Lake", "Aconite Violet", "Black"],
+  "270": ["Eugenia Red B", "Sulpher Yellow", "Olive Green", "Cossack Green"],
+  "271": ["Pomegranite Purple", "Cobalt Green", "Green Blue", "Deep Slate Green"],
+  "272": ["Pale Lemon Yellow", "Orange", "Turquoise Green", "Salvia Blue"],
+  "273": ["Hermosa Pink", "Pansy Purple", "Sudan Brown", "Neutral Gray"],
+  "274": ["Peach Red", "Dark Citrine", "Olympic Blue", "Light Mauve"],
+  "275": ["Etruscan Red", "Ecru", "Madder Brown", "Taupe Brown"],
+  "276": ["Eosine Pink", "Seashell Pink", "Yellow Green", "Black"],
+  "277": ["Spinel Red", "Rosolanc Purple", "Olive", "Dull Violet Black"],
+  "278": ["Cream Yellow", "Olive Ocher", "Cossack Green", "Dusky Green"],
+  "279": ["Raw Sienna", "Vinaceous Cinnamon", "Ecru", "Dark Tyrian Blue"],
+  "280": ["Eugenia Red B", "Lincoln Green", "Laelia Pink", "Taupe Brown"],
+  "281": ["Pale Lemon Yellow", "Benzol Green", "Cobalt Green", "Antwarp Blue"],
+  "282": ["Eugenia Red B", "Maple", "Cobalt Green", "Lilac"],
+  "283": ["Ochre Red", "Pale Burnt Lake", "Chromium Green", "Venice Green"],
+  "284": ["Eugenia Red A", "Apricot Yellow", "Sea Green", "Dusky Green"],
+  "285": ["Light Brown Drab", "Burnt Sienna", "Peach Red", "Turquoise Green"],
+  "286": ["Burnt Sienna", "Orange Yellow", "Peacock Blue", "Violet Blue"],
+  "287": ["Eosine Pink", "Pyrite Yellow", "Pale King's Blue", "Calamine Blue"],
+  "288": ["Yellow Orange", "Sepia", "Taupe Brown", "Black"],
+  "289": ["Lemon Yellow", "Light Green Yellow", "Violet Blue", "Dull Violet Black"],
+  "290": ["Vistoris Lake", "Pale Lemon Yellow", "Lincoln Green", "Cobalt Green"],
+  "291": ["Light Green Yellow", "Sea Green", "Cobalt Green", "Calamine Blue"],
+  "292": ["Pale Lemon Yellow", "Pinkish Cinnamon", "Isabella Color", "Ecru"],
+  "293": ["Raw Sienna", "Turquoise Green", "Artemesia Green", "Green"],
+  "294": ["Sulpher Yellow", "Cream Yellow", "Cossack Green", "Salvia Blue"],
+  "295": ["Cream Yellow", "Yellow", "Blue", "Dull Violet Black"],
+  "296": ["Sulpher Yellow", "Ochraceous Salmon", "Pale Raw Umber", "Slate Color"],
+  "297": ["Burnt Sienna", "Yellow Orange", "Olive Green", "Violet Blue"],
+  "298": ["Raw Sienna", "Lemon Yellow", "Peach Red", "Black"],
+  "299": ["Indian Lake", "Vinaceous Cinnamon", "Oil Green", "Antwarp Blue"],
+  "300": ["Grenadine Pink", "Cream Yellow", "Turquoise Green", "Calamine Blue"],
+  "301": ["Spectrum Red", "Ivory Buff", "Rainette Green", "Aconite Violet"],
+  "302": ["Cream Yellow", "Ecru", "Nile Blue", "Antwarp Blue"],
+  "303": ["Naples Yellow", "Peach Red", "Deep Slate Olive", "Neutral Gray"],
+  "304": ["Hay's Russet", "Cream Yellow", "Dark Citrine", "Benzol Green"],
+  "305": ["Pinkish Cinnamon", "Apricot Yellow", "Citron Yellow", "Turquoise Green"],
+  "306": ["Lemon Yellow", "Benzol Green", "Dull Viridian Green", "Nile Blue"],
+  "307": ["Carmine", "Grayish Lavender A", "Aconite Violet", "Cotinga Purple"],
+  "308": ["Fawn", "Scarlet", "English Red", "Cobalt Green"],
+  "309": ["Golden Yellow", "Apricot Orange", "Violet Blue", "Vandar Poel's Blue"],
+  "310": ["Sulpher Yellow", "Pinkish Cinnamon", "Olive", "Deep Slate Olive"],
+  "311": ["Pompeian Red", "Cream Yellow", "Dark Greenish Glaucous", "Light Green Yellow"],
+  "312": ["Burnt Sienna", "Yellow Orange", "Artemesia Green", "Helvetia Blue"],
+  "313": ["Carmine", "Yellow", "Diamine Green", "Black"],
+  "314": ["Eosine Pink", "Hay's Russet", "Deep Lyons Blue", "Dusky Madder Violet"],
+  "315": ["Grenadine Pink", "Sulpher Yellow", "Golden Yellow", "Eupatorium Purple"],
+  "316": ["Vandyke Red", "Dull Viridian Green", "Violet", "Red Violet"],
+  "317": ["Light Pinkish Cinnamon", "Ecru", "Lemon Yellow", "Turquoise Green"],
+  "318": ["Light Brownish Olive", "Blackish Olive", "Dusky Green", "Deep Slate Green"],
+  "319": ["Raw Sienna", "Apricot Yellow", "Yellow Orange", "Cossack Green"],
+  "320": ["Coral Red", "Sulpher Yellow", "Oil Green", "Light Glaucous Blue"],
+  "321": ["Light Brown Drab", "Sulpher Yellow", "Deep Slate Olive", "Salvia Blue"],
+  "322": ["Spectrum Red", "Brick Red", "Eupatorium Purple", "Blue Violet"],
+  "323": ["Cinnamon Buff", "Citron Yellow", "Madder Brown", "Black"],
+  "324": ["Pompeian Red", "Olympic Blue", "Aconite Violet", "Neutral Gray"],
+  "325": ["Eugenia Red B", "Naples Yellow", "Yellow Ocher", "Deep Slate Green"],
+  "326": ["Sulpher Yellow", "Peach Red", "Yellow Green", "Night Green"],
+  "327": ["Eosine Pink", "Raw Sienna", "Ecru", "Grayish Lavender B"],
+  "328": ["Brick Red", "Apricot Orange", "Vandyke Brown", "Light Porcelain Green"],
+  "329": ["Cream Yellow", "Grayish Lavender B", "Cotinga Purple", "Slate Color"],
+  "330": ["Olive Buff", "Nile Blue", "Salvia Blue", "Green Blue"],
+  "331": ["Indian Lake", "Dull Violet Black", "Light Mauve", "Violet"],
+  "332": ["Coral Red", "Scarlet", "Deep Slate Olive", "Dusky Green"],
+  "333": ["Burnt Sienna", "Lemon Yellow", "Cobalt Green", "Blue"],
+  "334": ["Seashell Pink", "Olive", "Yellow Green", "Antwarp Blue"],
+  "335": ["Vandyke Red", "Yellow Orange", "Violet", "Slate Color"],
+  "336": ["Eosine Pink", "Hay's Russet", "Pale Lemon Yellow", "Blackish Olive"],
+  "337": ["Vistoris Lake", "Laelia Pink", "Violet Carmine", "Black"],
+  "338": ["Carmine Red", "Orange Yellow", "Dusky Green", "Grayish Lavender B"],
+  "339": ["Ochraceous Salmon", "English Red", "Light Glaucous Blue", "Violet Blue"],
+  "340": ["Peach Red", "Sea Green", "Neutral Gray", "Black"],
+  "341": ["Grenadine Pink", "Cossack Green", "Deep Slate Olive", "Light Glaucous Blue"],
+  "342": ["Corinthian Pink", "Cream Yellow", "Orange Citrine", "Deep Slate Olive"],
+  "343": ["Burnt Sienna", "Ivory Buff", "Deep Grayish Olive", "Vandar Poel's Blue"],
+  "344": ["Cinnamon Buff", "Deep Lyons Blue", "Aconite Violet", "Black"],
+  "345": ["Hay's Russet", "Nile Blue", "Venice Green", "Blue Violet"],
+  "346": ["Rosolanc Purple", "Turquoise Green", "Light Green Yellow", "Andover Green"],
+  "347": ["Olive Yellow", "Sea Green", "Helvetia Blue", "Lilac"],
+  "348": ["Olive Buff", "Cossack Green", "Deep Slate Olive", "Cotinga Purple"]
+ },
+ "vol2": {
+  "1": ["Sulpher Yellow", "Seashell Pink", "Glaucous Green", "Grayish Lavender B", "White"],
+  "2": ["Raw Sienna (Vol. 2)", "Pale Burnt Lake", "Naples Yellow", "Light Pinkish Cinnamon", "Pinkish Cinnamon", "Citron Yellow", "Citrine (Vol. 2)"],
+  "3": ["Ecru", "Dark Citrine", "Vandyke Brown", "Light Porcelain Green", "Deep Violet / Plumbeous"],
+  "4": ["Hermosa Pink", "Old Rose", "Burnt Sienna", "Red", "Light Pinkish Cinnamon", "Yellow Orange"],
+  "5": ["Spectrum Red", "Ivory Buff", "Cobalt Green", "Dark Tyrian Blue", "Warm Gray", "Black"],
+  "6": ["Old Rose", "Maple", "Apricot Yellow", "Violet Blue", "Grayish Lavender B", "Deep Violet / Plumbeous"],
+  "7": ["Red", "Citrine (Vol. 2)", "Light Glaucous Blue", "Venice Green", "White"],
+  "8": ["Sulphine Yellow", "Krongbergs Green", "Diamine Green (Vol. 2)", "Dull Violet Black (Vol. 2)", "Lilac"],
+  "9": ["Yellow Ocher", "English Red", "Khaki", "Dull Citrine", "Andover Green", "Deep Indigo"],
+  "10": ["Eugenia Red B", "Vistoris Lake", "Maple", "White", "Mineral Gray"],
+  "11": ["Fawn", "Spinel Red", "Spectrum Red", "Indian Lake", "Red", "Aconite Violet"],
+  "12": ["Ivory Buff", "Khaki", "Deep Lyons Blue", "Dull Blue Violet", "Neutral Gray"],
+  "13": ["Pale Lemon Yellow", "Peach Red", "Green", "Nile Blue", "Deep Indigo"],
+  "14": ["Cameo Pink", "Carmine Red (Vol. 2)", "Seashell Pink", "Pinkish Cinnamon", "Buffy Citrine", "Nile Blue", "Deep Slate Green"],
+  "15": ["Fresh Color", "Scarlet", "Olive Buff", "Sudan Brown", "Eupatorium Purple", "Cotinga Purple"],
+  "16": ["Light Glaucous Blue", "Cerulian Blue", "Helvetia Blue", "Deep Lyons Blue", "Grayish Lavender A", "Grayish Lavender B", "Dark Soft Violet"],
+  "17": ["Vinaceous Cinnamon", "Light Glaucous Blue", "Dark Medici Blue", "Deep Indigo"],
+  "18": ["Eugenia Red A", "Golden Yellow", "Olive Ocher", "Light Brownish Olive", "Chromium Green", "Vandar Poel's Blue"],
+  "19": ["Ivory Buff", "Deep Lyons Blue", "Grayish Lavender A"],
+  "20": ["Hermosa Pink", "Yellow", "Turquoise Green", "Cobalt Green", "Calamine Blue"],
+  "21": ["Spinel Red", "Raw Sienna (Vol. 2)", "Sulpher Yellow", "Helvetia Blue", "Dull Violet Black (Vol. 2)"],
+  "22": ["Cinnamon Buff", "Green", "Cobalt Green", "Laelia Pink"],
+  "23": ["Pale Lemon Yellow", "Citron Yellow", "Light Glaucous Blue", "Grayish Lavender B", "Neutral Gray"],
+  "24": ["Fawn", "Eosine Pink", "Eugenia Red A", "Olive Yellow", "Olympic Blue"],
+  "25": ["Eosine Pink", "Seashell Pink", "Olympic Blue", "Purple Drab"],
+  "26": ["Sulpher Yellow", "Cinnamon Buff", "Pyrite Yellow", "Dusky Madder Violet"],
+  "27": ["Corinthian Pink", "Fawn", "Grenadine Pink", "Pansy Purple", "Naples Yellow"],
+  "28": ["Fawn", "Eosine Pink", "Vistoris Lake"],
+  "29": ["Naples Yellow", "Pyrite Yellow", "Citrine (Vol. 2)", "Artemesia Green", "Blackish Olive"],
+  "30": ["Cameo Pink", "English Red", "Orange Citrine", "Artemesia Green", "Blackish Olive", "Deep Slate Green"],
+  "31": ["Orange", "Artemesia Green", "Pale King's Blue", "Deep Slate Green"],
+  "32": ["Khaki", "Pale King's Blue", "Dull Violet Black (Vol. 2)"],
+  "33": ["Vinaceous Cinnamon", "Olive Buff", "Lemon Yellow", "Salvia Blue", "Laelia Pink", "White"],
+  "34": ["Vistoris Lake", "Seashell Pink", "Vandyke Brown", "Night Green"],
+  "35": ["Light Brown Drab", "Fresh Color", "Pomegranite Purple", "Dull Viridian Green", "Dark Perilla Purple"],
+  "36": ["Pale Purplish Vinaceous", "Old Rose", "Citron Yellow", "Calamine Blue", "Deep Slate Green"],
+  "37": ["Helvetia Blue", "Violet Blue", "Neutral Gray"],
+  "38": ["Eosine Pink", "Spectrum Red", "Deep Indigo", "White"],
+  "39": ["Orange Rufous", "Violet Blue", "Grayish Lavender B", "Lilac", "Blue Violet"],
+  "40": ["Sulpher Yellow", "Sea Green", "Grape Green"],
+  "41": ["Sepia", "Cobalt Green", "Peacock Blue", "White"],
+  "42": ["Cream Yellow", "Orange", "Oil Green", "Lincoln Green"],
+  "43": ["Pale Cinnamon-Pink", "Ivory Buff", "Night Green", "Laelia Pink"],
+  "44": ["Sea-foam Yellow", "Light Glaucous Blue", "Vandar Poel's Blue", "Mineral Gray"],
+  "45": ["Rosolanc Purple", "Cinnamon Buff", "Peacock Blue", "Dull Purplish Black"],
+  "46": ["Pale Ecru-Drab", "Grape Green", "Pale Kings Blue", "Pale Methy Blue", "Violet Ultramarine"],
+  "47": ["Coral Red", "Eugenia Red B", "Naples Yellow", "Pale Methy Blue", "Dull Purplish Black"],
+  "48": ["Corinthian Pink", "Vandar Poel's Blue", "White", "Neutral Gray"],
+  "49": ["Hermosa Pink", "Pale Ecru-Drab", "Hydrangea Red", "Cotinga Purple"],
+  "50": ["Olive Buff", "Dull Citrine", "Light Brownish Olive"],
+  "51": ["Dark Greenish Glaucous", "Pistachio Green", "Blue", "Dusky Green", "White"],
+  "52": ["Sulphine Yellow", "Blue", "Dull Violet Black (Vol. 2)"],
+  "53": ["Spectrum Red", "Yellow Green", "Cossack Green", "Dusky Green"],
+  "54": ["Light Brown Drab", "Pale Lemon Yellow", "Buffy Citrine", "Light Glaucous Blue"],
+  "55": ["Vandyke Red", "Sulpher Yellow", "Benzol Green", "Dull Violet Black (Vol. 2)", "Taupe Brown"],
+  "56": ["Fresh Color", "Raw Sienna (Vol. 2)", "Ivory Buff"],
+  "57": ["Red Orange", "Orange Citrine", "Light Brownish Olive", "Deep Slate Olive"],
+  "58": ["Vistoris Lake", "Light Glaucous Blue", "Deep Indigo"],
+  "59": ["Light Pinkish Cinnamon", "Citron Yellow", "Mars Brown Tobacco", "Glaucous Green"],
+  "60": ["Fawn", "Indian Lake", "Seashell Pink", "Ochraceous Salmon", "Apricot Orange", "Cinnamon Rufous"],
+  "61": ["Orange Rufous", "Andover Green", "Deep Indigo"],
+  "62": ["Cameo Pink", "Grayish Lavender A", "Lilac", "Dusky Madder Violet"],
+  "63": ["Pomegranite Purple", "Sulpher Yellow", "Glaucous Green", "Pale King's Blue", "Slate Color"],
+  "64": ["Red Orange", "Ivory Buff", "Dark Medici Blue", "Black"],
+  "65": ["Etruscan Red", "Dull Viridian Green", "Lincoln Green"],
+  "66": ["Corinthian Pink", "Spectrum Red", "Pale Lemon Yellow", "Pinkish Cinnamon", "Yellow"],
+  "67": ["Yellow Ocher", "Orange Rufous", "Artemesia Green", "Dull Violet Black (Vol. 2)"],
+  "68": ["Indian Lake", "Sulpher Yellow", "Olive Ocher", "Dark Greenish Glaucous", "Vandar Poel's Blue"],
+  "69": ["Jasper Red", "Pale Kings Blue", "Black"],
+  "70": ["Sulphine Yellow", "Pale Turtle Green", "Cossack Green", "Dull Violet Black (Vol. 2)"],
+  "71": ["Fawn", "Sudan Brown", "Pale King's Blue", "Mineral Gray", "Slate Color"],
+  "72": ["Jasper Red", "Pale Lemon Yellow", "Sepia", "Salvia Blue", "Neutral Gray"],
+  "73": ["Yellow Ocher", "Cobalt Green", "Black"],
+  "74": ["Light Pinkish Cinnamon", "Khaki", "Blue"],
+  "75": ["Red Orange", "Khaki", "Black"],
+  "76": ["Red", "Apricot Orange", "Cobalt Green", "Olympic Blue", "Black"],
+  "77": ["Vistoris Lake", "Naples Yellow", "Orange", "Chromium Green", "Cerulian Blue", "White"],
+  "78": ["Grenadine Pink", "Madder Brown", "Pale Turtle Green", "Cerulian Blue", "Black"],
+  "79": ["Corinthian Pink", "Scarlet", "Khaki", "Chromium Green", "Dull Purplish Black", "White"],
+  "80": ["Eosine Pink", "Orange", "Light Porcelain Green", "Calamine Blue"],
+  "81": ["Red", "Ivory Buff", "Vinaceous Cinnamon", "Antwarp Blue", "Eupatorium Purple", "Violet Carmine", "Black"],
+  "82": ["Corinthian Pink", "Eugenia Red A", "Ecru", "Antwarp Blue", "Eupatorium Purple", "Black"],
+  "83": ["Pyrite Yellow", "Orange Rufous", "Olympic Blue", "White", "Neutral Gray", "Black"],
+  "84": ["Old Rose", "Isabella Color", "Olive Buff", "Mars Brown Tobacco", "Pale King's Blue"],
+  "85": ["Corinthian Pink", "Pale Lemon Yellow", "Turquoise Green", "Black"],
+  "86": ["Ecru", "Dull Citrine", "Glaucous Green", "Helvetia Blue"],
+  "87": ["Ivory Buff", "Peach Red", "Orange Citrine", "Light Green Yellow", "Antwarp Blue", "Dusky Green", "White"],
+  "88": ["Eugenia Red B", "Cinnamon Buff", "Vinaceous Cinnamon", "Green", "Light Glaucous Blue", "Dark Soft Violet"],
+  "89": ["Naples Yellow", "Ivory Buff", "Green", "Dark Tyrian Blue", "Veronia Purple"],
+  "90": ["Hermosa Pink", "Maple", "Ecru", "Chromium Green", "Pale King's Blue", "Grayish Lavender A"],
+  "91": ["Cream Yellow", "Buffy Citrine", "Dark Medici Blue", "White"],
+  "92": ["Rosolanc Purple", "Glaucous Green", "Pistachio Green", "Grape Green", "Black"],
+  "93": ["Cream Yellow", "Pale Raw Umber", "Pale Kings Blue", "Light Glaucous Blue", "Black"],
+  "94": ["Corinthian Pink", "Old Rose", "Sea-foam Yellow", "Apricot Orange"],
+  "95": ["Spectrum Red", "White", "Black"],
+  "96": ["Jasper Red", "Vinaceous Cinnamon", "Orange Yellow", "Green"],
+  "97": ["Red Orange", "Naples Yellow", "Ochraceous Salmon", "Violet Ultramarine"],
+  "98": ["Pinkish Cinnamon", "Dull Citrine", "Pale Methy Blue"],
+  "99": ["Vinaceous Tawny", "Vistoris Lake", "Green", "White", "Warm Gray"],
+  "100": ["Red Orange", "Ecru", "Orange Yellow", "Antwarp Blue"],
+  "101": ["Red Orange", "White", "Black"],
+  "102": ["Eugenia Red A", "Pale Lemon Yellow", "Green", "Neutral Gray", "Black"],
+  "103": ["Jasper Red", "Diamine Green (Vol. 2)", "Blue", "White", "Black"],
+  "104": ["Light Brown Drab", "Eosine Pink", "Pomegranite Purple", "Sulpher Yellow", "Yellow", "Cerulian Blue", "Vandar Poel's Blue"],
+  "105": ["Naples Yellow", "Salvia Blue", "Olympic Blue", "White"],
+  "106": ["Rosolanc Purple", "Venice Green", "Dark Slate Purple", "White"],
+  "107": ["Apricot Yellow", "Green", "Violet Carmine", "White"],
+  "108": ["Eosine Pink", "Lemon Yellow", "Deep Violet / Plumbeous", "White", "Black"],
+  "109": ["Spinel Red", "White", "Black"],
+  "110": ["Olympic Blue", "White", "Black"],
+  "111": ["Coral Red", "Hays Russet (Vol. 2)", "Cinnamon Buff", "Pale King's Blue", "Venice Green", "Blue", "White", "Neutral Gray"],
+  "112": ["Red", "Sulpher Yellow", "Seashell Pink", "Ecru", "Dark Greenish Glaucous", "Cerulian Blue"],
+  "113": ["Eugenia Red B", "Spectrum Red", "Orange Yellow", "Turquoise Green", "Pale King's Blue", "Cerulian Blue"],
+  "114": ["Red Orange", "Ivory Buff", "Maple", "Violet Blue"],
+  "115": ["Hermosa Pink", "Spectrum Red", "Night Green", "Antwarp Blue", "White", "Black"],
+  "116": ["Naples Yellow", "Light Porcelain Green", "Neutral Gray", "Black"],
+  "117": ["Coral Red", "Sulpher Yellow", "Black"],
+  "118": ["Pale Lemon Yellow", "English Red", "Black"],
+  "119": ["Coral Red", "Dark Soft Violet", "Mineral Gray"],
+  "120": ["Yellow", "Antwarp Blue", "Violet Carmine", "Neutral Gray"],
+  "121": ["Rosolanc Purple", "White", "Black"],
+  "122": ["Apricot Orange", "White", "Black"],
+  "123": ["Pomegranite Purple", "White", "Black"],
+  "124": ["Pomegranite Purple", "Yellow Green", "Calamine Blue", "Black"],
+  "125": ["Pinkish Cinnamon", "Pale Raw Umber", "Artemesia Green", "Black"],
+  "126": ["Sulphine Yellow", "Neutral Gray", "Black"],
+  "127": ["Orange Yellow", "Green", "Black"],
+  "128": ["Red Orange", "Pistachio Green", "Olympic Blue", "Black"],
+  "129": ["Sulphine Yellow", "Benzol Green", "Helvetia Blue"],
+  "130": ["Apricot Yellow", "Neutral Gray", "Black"],
+  "131": ["Grenadine Pink", "Yellow Ocher", "Olympic Blue", "Black"],
+  "132": ["Hermosa Pink", "Sulpher Yellow", "Yellow"],
+  "133": ["Pomegranite Purple", "Neutral Gray", "Black"],
+  "134": ["Spinel Red", "Sulpher Yellow", "Cerulian Blue"],
+  "135": ["Indian Lake", "Ivory Buff", "Neutral Gray"],
+  "136": ["Carmine", "Yellow Orange", "Diamine Green (Vol. 2)"],
+  "137": ["Spectrum Red", "Ivory Buff", "Dull Viridian Green", "White"],
+  "138": ["Spectrum Red", "Lemon Yellow", "Violet"],
+  "139": ["Yellow", "Cerulian Blue", "White", "Black"],
+  "140": ["Pompeian Red", "Olive Buff", "Yellow", "Violet Blue", "Deep Violet / Plumbeous"],
+  "141": ["White", "Warm Gray", "Black"],
+  "142": ["Red Violet", "White", "Black"],
+  "143": ["Indian Lake", "Neutral Gray", "Black"],
+  "144": ["Green Blue", "White", "Black"],
+  "145": ["Eosine Pink", "Red Orange", "Olive Buff", "Pale King's Blue", "Neutral Gray", "Black"],
+  "146": ["Peach Red", "Warm Gray", "Slate Color"],
+  "147": ["Yellow Ocher", "Cerulian Blue", "White", "Black"],
+  "148": ["Red Orange", "Sulpher Yellow", "Pistachio Green", "Mineral Gray"],
+  "149": ["Spectrum Red", "White", "Neutral Gray", "Black"],
+  "150": ["Coral Red", "Seashell Pink", "Sepia", "Calamine Blue", "Vandar Poel's Blue"],
+  "151": ["Naples Yellow", "Sudan Brown", "Sea Green", "Salvia Blue", "Grayish Lavender B"],
+  "152": ["Eosine Pink", "Brown", "Seashell Pink", "Orange Yellow", "Rainette Green (Vol. 2)", "Pale King's Blue", "Dark Medici Blue", "Dusky Green", "Vandar Poel's Blue"],
+  "153": ["Etruscan Red", "Hays Russet (Vol. 2)", "Yellow Orange", "Pale Raw Umber", "Pale King's Blue", "Laelia Pink"],
+  "154": ["Carmine Red (Vol. 2)", "Cream Yellow", "Orange Rufous", "Light Glaucous Blue", "Violet Blue", "Vandar Poel's Blue", "Laelia Pink", "White", "Black"],
+  "155": ["Pyrite Yellow", "Orange Citrine", "Vandar Poel's Blue", "Violet Carmine"],
+  "156": ["Old Rose", "Naples Yellow", "English Red", "Mars Brown Tobacco", "Vandar Poel's Blue", "Black"],
+  "157": ["Ochraceous Salmon", "White", "Black"],
+  "158": ["Jasper Red", "Naples Yellow", "Ochraceous Salmon", "Orange Citrine", "Helvetia Blue"],
+  "159": ["Spectrum Red", "Seashell Pink", "Grayish Lavender B", "Blue Violet"],
+  "160": ["Orange Yellow", "Cotinga Purple", "White"],
+  "161": ["Scarlet", "Pistachio Green", "White", "Slate Color"],
+  "162": ["Coral Red", "Pale Lemon Yellow", "Blackish Olive", "Venice Green"],
+  "163": ["Old Rose", "Olive Ocher", "Mars Brown Tobacco", "Pale King's Blue", "Violet Blue", "Deep Violet / Plumbeous"],
+  "164": ["Coral Red", "Red", "Ivory Buff", "Sepia", "Dusky Madder Violet"],
+  "165": ["Cream Yellow", "Sea Green", "Cerulian Blue", "White", "Black"],
+  "166": ["Yellow", "Apricot Orange", "Green Blue", "Dark Medici Blue"],
+  "167": ["Red Orange", "Apricot Yellow", "Calamine Blue", "Dusky Green", "White"],
+  "168": ["Sulphine Yellow", "Vandyke Brown", "Green Blue", "White"],
+  "169": ["Pale Kings Blue", "Green Blue"],
+  "170": ["Pale Kings Blue", "Light Glaucous Blue", "Violet Blue"],
+  "171": ["Pomegranite Purple", "Apricot Yellow", "White"],
+  "172": ["Sea Green", "White"],
+  "173": ["Spectrum Red", "Pale Turtle Green", "Deep Slate Olive", "White"],
+  "174": ["Cossack Green", "Dusky Green", "White"],
+  "175": ["Carmine Red (Vol. 2)", "Yellow Ocher", "White"],
+  "176": ["Coral Red", "Red Orange", "Pale Lemon Yellow", "Cinnamon Buff", "Orange Citrine", "Pale Kings Blue", "Dark Medici Blue", "Dark Tyrian Blue"],
+  "177": ["Burnt Sienna", "Light Green Yellow", "Light Porcelain Green", "Cossack Green"],
+  "178": ["Pale Cinnamon-Pink", "Burnt Sienna", "Orange", "Dull Purplish Black"],
+  "179": ["Orange Citrine", "Dark Tyrian Blue", "White"],
+  "180": ["Vinaceous Tawny", "Naples Yellow", "Dull Viridian Green", "White", "Black"],
+  "181": ["Carmine", "Orange Yellow", "White", "Black"],
+  "182": ["Yellow Orange", "Cobalt Green", "White"],
+  "183": ["Pale Cinnamon-Pink", "Scarlet", "Apricot Orange", "Green Blue", "White"],
+  "184": ["English Red", "Vandar Poel's Blue", "Black"],
+  "185": ["Spectrum Red", "Yellow Ocher", "Diamine Green (Vol. 2)", "Black"],
+  "186": ["Grenadine Pink", "Light Glaucous Blue", "Black"],
+  "187": ["Coral Red", "Pale Lemon Yellow", "Krongbergs Green", "Light Glaucous Blue", "Black"],
+  "188": ["Calamine Blue", "White", "Black"],
+  "189": ["Pomegranite Purple", "Pyrite Yellow", "Salvia Blue", "White", "Black"],
+  "190": ["Cobalt Green", "White"],
+  "191": ["Eugenia Red A", "Grayish Lavender A", "White", "Black"],
+  "192": ["Spinel Red", "Yellow Ocher", "White", "Neutral Gray"],
+  "193": ["Carmine", "Light Green Yellow", "Pale King's Blue", "Deep Violet / Plumbeous", "White"],
+  "194": ["Apricot Yellow", "White", "Black"],
+  "195": ["English Red", "Mars Brown Tobacco", "Chromium Green", "Olympic Blue", "White"],
+  "196": ["Apricot Yellow", "Orange", "Light Glaucous Blue", "Helvetia Blue", "Dark Medici Blue", "White"],
+  "197": ["Pompeian Red", "Olive Ocher", "Benzol Green", "White", "Black"],
+  "198": ["Orange", "Madder Brown", "Oil Green", "White"],
+  "199": ["English Red", "Cossack Green", "White", "Black"],
+  "200": ["Apricot Orange", "Dusky Green", "White"],
+  "201": ["Cream Yellow", "Dull Viridian Green", "White", "Black"],
+  "202": ["Ochraceous Salmon", "Pale Kings Blue", "Venice Green", "Black"],
+  "203": ["Hermosa Pink", "Light Brown Drab", "Indian Lake", "Vandyke Brown"],
+  "204": ["Rosolanc Purple", "Pale Kings Blue"],
+  "205": ["Scarlet", "Pale Kings Blue", "Deep Slate Green"],
+  "206": ["Pinkish Cinnamon", "Yellow", "Peach Red", "Turquoise Green", "Pale Kings Blue", "Cerulian Blue", "Grayish Lavender A"],
+  "207": ["Pale Purplish Vinaceous", "Khaki", "Madder Brown", "Nile Blue", "Grayish Lavender B"],
+  "208": ["Eugenia Red B", "Naples Yellow", "Cinnamon Rufous", "Pale Turtle Green", "Chromium Green", "Nile Blue", "Black"],
+  "209": ["Pomegranite Purple", "Golden Yellow", "Mars Brown Tobacco", "Olympic Blue", "White", "Black"],
+  "210": ["Spectrum Red", "Naples Yellow", "Peach Red", "Pale Raw Umber", "Green", "Neutral Gray"],
+  "211": ["Maple", "Vandyke Brown", "Light Green Yellow", "Green", "Cobalt Green", "Olympic Blue", "White"],
+  "212": ["Pale Purplish Vinaceous", "Ecru", "Olive", "Sudan Brown", "Blue", "White", "Black"],
+  "213": ["Cameo Pink", "Eugenia Red B", "Venice Green", "Warm Gray", "Black"],
+  "214": ["Coral Red", "Naples Yellow", "Pale King's Blue", "Deep Indigo"],
+  "215": ["Hydrangea Red", "Olive Ocher", "Vandar Poel's Blue", "Grayish Lavender B", "Black"],
+  "216": ["Eosine Pink", "Sulphine Yellow", "Pale Turtle Green", "Helvetia Blue", "White", "Mineral Gray", "Black"],
+  "217": ["Sudan Brown", "Salvia Blue", "Calamine Blue", "Olympic Blue", "Black"],
+  "218": ["Spinel Red", "Vandyke Red", "Orange Yellow", "Vandyke Brown", "Green", "Light Glaucous Blue", "Mineral Gray", "Black"],
+  "219": ["Coral Red", "Hydrangea Red", "Brick Red", "Yellow Green", "Calamine Blue", "Dark Medici Blue", "Black"],
+  "220": ["Grenadine Pink", "Eosine Pink", "Naples Yellow", "Seashell Pink", "Citrine (Vol. 2)", "Pale King's Blue", "Violet Blue"],
+  "221": ["Brick Red", "Cinnamon Buff", "Olive Buff", "Peach Red", "Laelia Pink"],
+  "222": ["Brick Red", "Yellow", "Khaki", "Artemesia Green", "Nile Blue", "Calamine Blue", "Black"],
+  "223": ["Ivory Buff", "Light Glaucous Blue", "Olympic Blue", "Laelia Pink", "Dark Soft Violet", "Black"],
+  "224": ["Apricot Yellow", "Green", "White", "Mineral Gray"],
+  "225": ["Yellow Ocher", "Turquoise Green", "Blackish Olive", "Pale Kings Blue", "Venice Green", "Dark Medici Blue"],
+  "226": ["Pale Lemon Yellow", "Olive Buff", "Dull Citrine", "Chromium Green", "Calamine Blue"],
+  "227": ["Cameo Pink", "Fresh Color", "Red Orange", "Ivory Buff", "Vandyke Brown", "Artemesia Green"],
+  "228": ["Light Brown Drab", "Brick Red", "Sulphine Yellow", "Citron Yellow", "Turquoise Green", "Light Porcelain Green", "Dull Purplish Black"],
+  "229": ["Eugenia Red A", "Calamine Blue", "Dark Medici Blue", "Vandar Poel's Blue", "Black"],
+  "230": ["Corinthian Pink", "Naples Yellow", "Pale King's Blue", "Venice Green", "Grayish Lavender B", "Neutral Gray"],
+  "231": ["Corinthian Pink", "Cream Yellow", "Maple", "English Red", "Chromium Green", "Pale Methy Blue", "Violet", "Black"],
+  "232": ["Eugenia Red A", "Yellow Ocher", "Green Blue", "Dark Medici Blue", "Warm Gray", "Black"],
+  "233": ["Eosine Pink", "Orange Yellow", "Venice Green", "Helvetia Blue", "Neutral Gray", "Black"]
+ }
+}
